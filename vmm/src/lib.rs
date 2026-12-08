@@ -403,6 +403,8 @@ pub fn feature_list() -> Box<[String]> {
         "tracing".to_string(),
         #[cfg(feature = "ivshmem")]
         "ivshmem".to_string(),
+        #[cfg(feature = "tdx")]
+        "tdx".to_string(),
     ])
 }
 
