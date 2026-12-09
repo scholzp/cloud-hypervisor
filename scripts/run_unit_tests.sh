@@ -12,7 +12,7 @@ cargo_args=("")
 # We test the superset of all unit tests in one go.
 features="fw_cfg,ivshmem,pvmemcontrol"
 if [[ $(uname -m) = "x86_64" ]]; then
-    features+=",hypervisor/mshv_emulator,sev_snp"
+    features+=",hypervisor/mshv_emulator,sev_snp,tdx"
 fi
 cargo_args+=("--features $features")
 
